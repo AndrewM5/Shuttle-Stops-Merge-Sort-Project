@@ -27,8 +27,23 @@ https://github.com/user-attachments/assets/17a4eb45-ca5b-473b-8ae1-ac95b3fb47af
 ## Problem Breakdown & Computational Thinking
 
 Flowchart:
-
-
+```mermaid
+flowchart TD
+    A[Make Stops] --> B[Click Rank button]
+    B --> C{Valid Stops}
+    C -- No --> D[Try again message] --> A
+    C -- Yes --> E[make a list of stops]
+    E --> F[Merge Sort: split list in halves]
+    F --> G{Section is done}
+    G -- Yes --> H[Sorted]
+    G -- No --> F
+    H --> I[Merge two halves: compare stops and take bigger one]
+    I --> J[Add curent step to animation]
+    J --> K{(Is there more merges)}
+    K -- Yes --> F
+    K -- No --> L[Show complete ranking table]
+    L --> M[Play animation]
+```
 The four pillars:
 
 Decomposition: 
