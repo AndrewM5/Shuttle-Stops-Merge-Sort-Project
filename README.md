@@ -21,6 +21,9 @@ Why it fits this problem
 
 Video recording of app:
 
+https://github.com/user-attachments/assets/17a4eb45-ca5b-473b-8ae1-ac95b3fb47af
+
+
 ## Problem Breakdown & Computational Thinking
 
 Flowchart:
