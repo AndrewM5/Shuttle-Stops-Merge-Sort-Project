@@ -66,7 +66,7 @@ Now open http://localhost:7860
 
 ## Testing
 
-Made `python test_app.py`to run 16 tests. These tests try all kinds of values and names. It also tests edge cases to find errors in the code.
+Made `test_app.py`to run 16 tests. These tests try all kinds of values and names. It also tests edge cases to find errors in the code.
 - Correctness: trys typical lists, already-sorted and reversed lists, and random.
 - Ties: equal crowds keep the order the user entered them, even when all crows are equal or 0.
 - Input validation: a bad input gives an error message instead of crashing like missing comma, missing name or count, special symbols, decimals, negatives, unreasonably high crowds, duplicate stops, more than 20 stops.
