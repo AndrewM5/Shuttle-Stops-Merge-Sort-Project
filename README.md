@@ -16,8 +16,10 @@ Why it fits this problem
 - Same sorting pattern everytime, making it easy to follow.
 
 ## Demo
+<img width="1901" height="909" alt="testing_done" src="https://github.com/user-attachments/assets/1dad8f06-fe0d-4962-a26e-4fe17e90d587" />
+<img width="647" height="577" alt="table_done" src="https://github.com/user-attachments/assets/e04c357b-6691-449c-9b8d-43f1e8c7cac8" />
 
-Video recording link:
+Video recording of app:
 
 ## Problem Breakdown & Computational Thinking
 
